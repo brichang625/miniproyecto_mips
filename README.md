@@ -1,5 +1,59 @@
 # Producción de una fábrica en MIPS
 
+Materia: Organización y Arquitectura de Computadores | Periodo: 2026-2 | Estado: Completado
+
+## Equipo de trabajo
+
+[Briana Chang](https://github.com/brichang625) · [José Gabela](https://github.com/JGabela)
+
+## Capturas / Demo
+
+![Salida del simulador con 200 piezas](docs/screenshots/main.png)
+
+[Registros](docs/screenshots/registros.png) · [Código](docs/screenshots/codigo.png) · [Reporte](documentacion/reporte_proyecto.pdf)
+
+## Funcionalidad
+
+- [x] Cargar los valores de producción de la versión base. [Commit](https://github.com/brichang625/miniproyecto_mips/commit/bc0d313af2f843303fdd468e7862663578be45d9)
+- [x] Calcular y guardar el total del turno. [Commit](https://github.com/brichang625/miniproyecto_mips/commit/0436036b64423d0cdbab68a0d5616e2f0a0e0c75)
+- [x] Comparar los operandos y mostrar el resultado cuando son distintos. [Commit](https://github.com/brichang625/miniproyecto_mips/commit/0436036b64423d0cdbab68a0d5616e2f0a0e0c75)
+
+## Tecnologías
+
+`MIPS32` | `MARS`
+
+## Ejecución
+
+```bash
+git clone https://github.com/brichang625/miniproyecto_mips.git
+cd miniproyecto_mips
+```
+
+Abre `version_final/programa_final.s` en MARS. Ensambla con F3 y ejecuta con F5. Comprueba que 25 × 8 produce 200 en `$t2` y que la consola muestra `Produccion calculada: 200`. Para comparar, abre `version_base/programa_base.s`.
+
+## Métricas de Progreso
+
+| Indicador | Valor |
+|---|---:|
+| [Commits totales](https://github.com/brichang625/miniproyecto_mips/commits/main/) | 18 |
+| [Issues](https://github.com/brichang625/miniproyecto_mips/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/brichang625/miniproyecto_mips/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
+| Cobertura de pruebas | Sin medir |
+| Última actualización | 2026-12-17 |
+
+Rama `main`. Incluye la integración de esta documentación.
+
+## Reflexión y Aprendizajes
+
+- **Habilidades desarrolladas.** Aprendí a seguir los datos desde la memoria hasta los registros y a comprobar el resultado antes de imprimirlo.
+
+- **Qué funcionó bien.** Con 25 piezas por hora y 8 horas, el registro $t2 y la salida del simulador muestran 200. Eso permite distinguir un error de cálculo de uno de impresión.
+
+- **Qué se podría mejorar.** Probaría dos operandos iguales. El salto evita imprimir el resultado en ese caso y convendría inicializar explícitamente $t3 antes de guardarlo.
+
+- **Conceptos clave aplicados.** Carga y almacenamiento de palabras, multiplicación, saltos condicionales y llamadas al sistema.
+
+---
+
 **Asignatura:** UCOM250 Organización y Arquitectura de Computadores  
 **Integrantes:** Briana Chang y Jose Gabela  
 **Año:** 2026  
